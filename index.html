@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yamuna Sree — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Noise overlay -->
+  <div class="noise"></div>
+
+  <!-- ───── NAV ───── -->
+  <nav id="navbar">
+    <a href="#home" class="nav-logo">YAMUNA</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#about" class="mob-link">About</a>
+    <a href="#skills" class="mob-link">Skills</a>
+    <a href="#projects" class="mob-link">Projects</a>
+    <a href="#contact" class="mob-link">Contact</a>
+  </div>
+
+  <!-- ───── HERO ───── -->
+  <section id="home" class="hero-section">
+    <div class="hero-bg-text">YAMUNA</div>
+    <div class="hero-inner">
+      <div class="hero-left reveal-left">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">Yamuna<br><em>Sree</em></h1>
+        <div class="hero-role">
+          <span class="role-label">—</span>
+          <span id="typed-text"></span>
+          <span class="cursor-blink">|</span>
+        </div>
+        <p class="hero-bio">
+          Engineering student driven by creativity, clean code, and building digital experiences that leave an impression.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="cta-primary">View Work</a>
+          <a href="#contact" class="cta-secondary">Get In Touch ↗</a>
+        </div>
+      </div>
+      <div class="hero-right reveal-right">
+        <div class="profile-wrap">
+          <div class="profile-ring"></div>
+          <div class="profile-img-box">
+            <img src="profile.jpeg" alt="Yamuna Sree" onerror="this.style.display='none'; this.parentElement.classList.add('no-img')">
+            <div class="profile-initials">YS</div>
+          </div>
+          <div class="profile-badge">Open to Opportunities</div>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-val">Creative</span>
+            <span class="stat-key">Thinker</span>
+          </div>
+          <div class="stat">
+            <span class="stat-val">Modern</span>
+            <span class="stat-key">Designer</span>
+          </div>
+          <div class="stat">
+            <span class="stat-val">100%</span>
+            <span class="stat-key">Passion</span>
+          </div>
+          <div class="stat">
+            <span class="stat-val">∞</span>
+            <span class="stat-key">Curiosity</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">scroll down <span class="arrow-down">↓</span></div>
+  </section>
+
+  <!-- ───── ABOUT ───── -->
+  <section id="about" class="about-section">
+    <div class="section-inner">
+      <div class="section-label">01 / About</div>
+      <div class="about-grid">
+        <div class="about-headline reveal-up">
+          <h2>Engineering student<br><em>building things</em><br>that matter.</h2>
+        </div>
+        <div class="about-body reveal-up" style="transition-delay:.15s">
+          <p>I'm Yamuna Sree — a passionate engineering student with a love for web development, creative design, and problem-solving. I thrive at the intersection of technology and creativity, crafting interfaces that are both functional and beautiful.</p>
+          <p>When I'm not coding, I'm exploring new design trends, experimenting with UI concepts, and continuously leveling up my skills to build impactful solutions.</p>
+          <div class="about-tags">
+            <span>HTML/CSS/JS</span>
+            <span>C Programming</span>
+            <span>UI/UX Design</span>
+            <span>Creative Dev</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── SKILLS ───── -->
+  <section id="skills" class="skills-section">
+    <div class="section-inner">
+      <div class="section-label">02 / Skills</div>
+      <h2 class="section-title reveal-up">Skills &amp; Expertise</h2>
+      <p class="section-sub reveal-up">A blend of technical depth and creative intuition.</p>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal-up" style="transition-delay:.05s">
+          <div class="skill-icon">💻</div>
+          <h3>Web Development</h3>
+          <p>HTML, CSS, JavaScript, responsive design, UI/UX, interactive animations, and modern website creation.</p>
+          <div class="skill-line"></div>
+        </div>
+        <div class="skill-card reveal-up" style="transition-delay:.1s">
+          <div class="skill-icon">⚡</div>
+          <h3>Programming</h3>
+          <p>Strong grasp of C programming, algorithms, problem-solving patterns, and core coding concepts.</p>
+          <div class="skill-line"></div>
+        </div>
+        <div class="skill-card reveal-up" style="transition-delay:.15s">
+          <div class="skill-icon">🎨</div>
+          <h3>Creative Design</h3>
+          <p>Crafting visually compelling interfaces with modern layouts, thoughtful color, and smooth UX.</p>
+          <div class="skill-line"></div>
+        </div>
+        <div class="skill-card reveal-up" style="transition-delay:.2s">
+          <div class="skill-icon">🚀</div>
+          <h3>Innovation</h3>
+          <p>Passionate about building unique projects, learning emerging technologies, and solving real problems.</p>
+          <div class="skill-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── PROJECTS ───── -->
+  <section id="projects" class="projects-section">
+    <div class="section-inner">
+      <div class="section-label">03 / Projects</div>
+      <h2 class="section-title reveal-up">Featured Work</h2>
+      <p class="section-sub reveal-up">Highlighted projects and technical experiments.</p>
+
+      <div class="projects-grid">
+        <div class="project-card reveal-up" style="transition-delay:.05s">
+          <div class="project-num">01</div>
+          <h3>Interactive Portfolio Website</h3>
+          <p>A premium animated personal portfolio with modern UI, responsive layout, and smooth micro-interactions built from scratch.</p>
+          <div class="project-footer">
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <a href="#" class="project-link">View ↗</a>
+          </div>
+        </div>
+        <div class="project-card reveal-up" style="transition-delay:.1s">
+          <div class="project-num">02</div>
+          <h3>Student Management System</h3>
+          <p>A system to efficiently organize and manage student records with a clean interface and robust functionality.</p>
+          <div class="project-footer">
+            <div class="project-tags">
+              <span>C Programming</span>
+            </div>
+            <a href="#" class="project-link">View ↗</a>
+          </div>
+        </div>
+        <div class="project-card reveal-up" style="transition-delay:.15s">
+          <div class="project-num">03</div>
+          <h3>Creative UI Designs</h3>
+          <p>A collection of modern user interfaces and digital experiences designed with a focus on user engagement and visual appeal.</p>
+          <div class="project-footer">
+            <div class="project-tags">
+              <span>UI/UX</span><span>Design</span>
+            </div>
+            <a href="#" class="project-link">View ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── CONTACT ───── -->
+  <section id="contact" class="contact-section">
+    <div class="section-inner">
+      <div class="section-label">04 / Contact</div>
+      <div class="contact-inner reveal-up">
+        <h2>Let's build<br><em>something great.</em></h2>
+        <p>Open to collaborations, internships, and creative opportunities. Don't hesitate to reach out.</p>
+        <div class="contact-links">
+          <a href="mailto:yxmuna@gmail.com" class="contact-link email">
+            <span class="cl-icon">✉</span>
+            <div>
+              <span class="cl-label">Email</span>
+              <span class="cl-val">yxmuna@gmail.com</span>
+            </div>
+          </a>
+          <a href="https://wa.me/6238714747" target="_blank" class="contact-link whatsapp">
+            <span class="cl-icon">💬</span>
+            <div>
+              <span class="cl-label">WhatsApp</span>
+              <span class="cl-val">+91 6238714747</span>
+            </div>
+          </a>
+          <a href="https://instagram.com/yamunnna" target="_blank" class="contact-link instagram">
+            <span class="cl-icon">📸</span>
+            <div>
+              <span class="cl-label">Instagram</span>
+              <span class="cl-val">@yamunnna</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── FOOTER ───── -->
+  <footer>
+    <span>© 2026 Yamuna Sree</span>
+    <span>Crafted with creativity &amp; passion ✦</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
